@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VerifyVASP is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+VerifyVASP is a Singapore-headquartered RegTech company providing a FATF Recommendation 16 compliant Travel Rule solution for virtual asset service providers (VASPs). Its products include the Travel Rule Protocol (peer-to-peer encrypted messaging for exchanging originator and beneficiary data between VASPs), the VerifyName Protocol (real-time identity matching for first-party transfers in non-obliged jurisdictions), and VerifyWallet (cryptographic ownership proof for self-hosted wallets). Members integrate through a self-hosted enclave and documented REST APIs and callbacks, using the IVMS101 data standard.
+
+**Areas:** Company · Travel Rule · Compliance · RegTech · Virtual Assets · Cryptocurrency · KYC · AML · Identity Verification
+
+## VerifyVASP on APIs.io
+
+Everything profiled for VerifyVASP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/verifyvasp/](https://apis.io/providers/verifyvasp/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [VerifyVASP Enclave API](https://apis.io/apis/verifyvasp/verifyvasp-enclave-api-api/) — The Enclave API API from VerifyVASP, for enclave api.
+- [VerifyVASP VASP API](https://apis.io/apis/verifyvasp/verifyvasp-vasp-api-api/) — The VASP API API from VerifyVASP, for vasp api.
+- [VerifyVASP VN Enclave API](https://apis.io/apis/verifyvasp/verifyvasp-vn-enclave-api-api/) — The VN Enclave API API from VerifyVASP, for vn enclave api.
+- [VerifyVASP VN VASP API](https://apis.io/apis/verifyvasp/verifyvasp-vn-vasp-api-api/) — The VN VASP API API from VerifyVASP, for vn vasp api.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Verifyvasp Webhooks](https://apis.io/asyncapis/verifyvasp/verifyvasp-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VerifyVASP Agentic Access](https://apis.io/agentic-access/verifyvasp/verifyvasp-agentic-access/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [VerifyVASP Tr Integration Steps Overlay](https://apis.io/overlays/verifyvasp/verifyvasp-tr-integration-steps-overlay/)
+- [VerifyVASP Vn Integration Steps Overlay](https://apis.io/overlays/verifyvasp/verifyvasp-vn-integration-steps-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VerifyVASP API Rules](https://apis.io/rules/verifyvasp/verifyvasp-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VerifyVASP Authentication](https://apis.io/security/verifyvasp/verifyvasp-authentication/)
+- [VerifyVASP Domain Security](https://apis.io/security/verifyvasp/verifyvasp-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VerifyVASP Plans Pricing](https://apis.io/plans/verifyvasp/verifyvasp-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [VerifyVASP Rate Limits](https://apis.io/rate-limits/verifyvasp/verifyvasp-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.verifyvasp.com/en/)
+- [Documentation](https://docs.verifyvasp.com/)
+- [Getting started](https://docs.verifyvasp.com/reference/onboarding)
+- [API reference](https://docs.verifyvasp.com/reference)
+- [Support](https://www.verifyvasp.com/en/company/contact/)
+- [Changelog](https://docs.verifyvasp.com/reference/change-logs)
+- [Blog](https://www.verifyvasp.com/en/news/)
+- [Terms of service](https://www.verifyvasp.com/en/terms-of-service/)
+- [Privacy policy](https://www.verifyvasp.com/en/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 48.7** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 48.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 42.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/verifyvasp/](https://apis.io/providers/verifyvasp/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VerifyVASP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/verifyvasp/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
